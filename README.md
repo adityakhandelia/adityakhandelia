@@ -1,76 +1,131 @@
-<!-- <h1 align="center">Hi, I'm <b>Aditya Khandelia</b> 👋</h1>
-<h3 align="center">AI and ML Programmer</h3>
+<div align="center">
 
----
+<h1>Hi, I'm Aditya Khandelia 👋</h1>
 
-### 🧠 About Me
--  Passionate about **Artificial Intelligence & Machine Learning**
--  Interested in **Deep Learning, Computer Vision, NLP & Audio Intelligence**
--  Working on real-world AI solutions with strong practical deployment focus
--  Exploring **systems-level ML optimization and scalable AI pipelines**
+<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A9BCF5&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Applied+ML+and+Gen-AI+Enthusiast;B.Tech+CSE+%40+JIIT+Noida+%282027%29;700%2B+LeetCode+Problems+Solved">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A9BCF5&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Applied+ML+and+Gen-AI+Enthusiast;B.Tech+CSE+%40+JIIT+Noida+%282027%29;700%2B+LeetCode+Problems+Solved" alt="Typing SVG">
+</a>
 
----
-
-###  Skills & Technologies
-| Category | Skills |
-|---------|--------|
-| **Programming** | Python |
-| **Core Machine Learning** | Model Training, Evaluation, Feature Engineering |
-| **Deep Learning** | PyTorch, TensorFlow, CNNs, RNNs, Transformers |
-| **Domains** | Image Processing, Audio Emotion Recognition, Security AI |
-| **Tools** | Git, Linux, Jupyter Notebook, VS Code |
-
----
-
-###  Featured Projects
-
-| Project | Description | Tech Stack |
-|--------|-------------|------------|
-| **Image Forgery Detector** | Detects tampered and manipulated images using feature-level and deep-learning-based techniques. | Python, OpenCV, CNNs |
-| **Samudra: Smart AI Based Marine Unified Response & Alert System** | AI-powered marine safety system for detecting distress and sending automated alerts for emergency response. | Python, Deep Learning, IoT Integration |
-| **Emotion Detector (Audio-based)** | Classifies emotional tone from speech using signal processing + neural networks. | Python, Librosa, RNN/CNN Audio Models |
-
----
-
-###  GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adityakhandelia&show_icons=true&theme=default" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityakhandelia&layout=compact&theme=default" height="165">
+<p>
+<a href="https://www.linkedin.com/in/aditya-khandelia-4576a0274/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/adityakhandelia"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://leetcode.com/u/aditya1812khandelia/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+<a href="mailto:aditya1812khandelia@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
-
-###  Streak & Activity
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityakhandelia&theme=default">
-</p>
+</div>
 
 ---
 
-### 🤝 Connect With Me
-<p align="left">
-<a href="https://github.com/adityakhandelia"><img src="https://img.shields.io/badge/GitHub-000?logo=github&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/aditya-khandelia-4576a0274/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white"></a>
-</p>
+## 🧑‍💻 About Me
+
+- 🎓 **B.Tech in Computer Science** @ Jaypee Institute of Information Technology, Noida (2023–2027) · CGPA 7.8/10
+- 💻 Full-stack developer with **React, Node.js, Express, MongoDB**, building real-time, production-style applications
+- 🤖 Passionate about **applied Machine Learning and Generative AI** — LLM fine-tuning, computer vision, and NLP pipelines
+- 🔢 Strong problem solver with **700+ LeetCode problems** solved and a peak competitive rating of **1745**
+- 🔍 Currently exploring **scalable ML systems and real-time analytics pipelines**
 
 ---
 
-⭐ *Feel free to explore my repositories and reach out for collaboration or discussions!* -->
-# 💫 About Me:
-Prefinal-year Engineering student and AI/ML enthusiast with hands-on experience in deep learning and large language models.<br><br>I have worked on CNN-based computer vision projects and multiple LLM fine-tuning workflows, focusing on data preparation, model optimization, and evaluation. My interests lie in building scalable ML systems rather than just training models.<br><br>I actively explore open-source projects, contributing to features, bug fixes, and documentation while learning from real-world codebases.
+## 🛠️ Tech Stack
 
+**Languages**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aditya-khandelia-4576a0274/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aditya1812khandelia@gmail.com) 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776A6?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Tauri](https://img.shields.io/badge/tauri-%2324C8DB.svg?style=for-the-badge&logo=tauri&logoColor=%23FFFFFF) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=adityakhandelia&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=adityakhandelia&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=adityakhandelia&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+**Web Development**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**ML & AI**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**Databases & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=adityakhandelia&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured Projects
+
+### [SENTINEL-AI](https://github.com/adityakhandelia/SENTINEL-AI) — Real-Time Violence & Anomaly Detection
+Real-time surveillance analytics pipeline integrating **YOLOv8-Pose, SORT tracking, and Kalman filtering** to detect fights and falls with persistent person identities across frames.
+- Built a temporal threat-detection engine using 30-frame sliding windows, k-d trees, and motion analysis — **0.83 F1-score, 95% recall** on a 40-clip benchmark
+- Optimized CPU-only inference to **5–20 FPS** with multithreaded frame ingestion and frame-dropping to prevent stale-frame accumulation
+- Automated incident dispatch through the **Telegram API**
+
+`Python` `YOLOv8-Pose` `OpenCV` `NumPy` `scikit-learn` `PyTorch`
+
+### [Expert-Session-Booking_System](https://github.com/adityakhandelia/Expert-Session-Booking_System) — Real-Time Session Scheduling
+Full-stack booking platform with a **React** frontend and **Node.js/Express** backend for scheduling expert sessions across web and mobile clients.
+- Architected **8+ RESTful APIs** for session management, booking creation, and availability tracking
+- Designed MongoDB models with compound unique indexes on `(expertId, date, timeslot)` — **eliminating double-booking race conditions**
+- Built an event-driven layer (**Socket.io**) broadcasting live slot availability to all connected clients
+
+`Node.js` `Express` `React` `MongoDB` `Socket.io`
+
+### [SQL-Genie](https://github.com/adityakhandelia/SQL-Genie) — Text-to-SQL Generation
+Resource-efficient **Generative AI pipeline** for natural-language database querying, using LoRA fine-tuning and quantized inference.
+- Processed **10K+ Text-to-SQL samples** from Spider/WikiSQL with schema-aware prompt pipelines built from database metadata
+- Unified structured prompts incorporating table schemas and column relationships for contextual SQL generation
+- Implemented evaluation workflows to validate generated SQL correctness and model reliability
+
+`Python` `PyTorch` `HuggingFace Transformers`
+
+---
+
+## 💼 Experience
+
+**Research Intern — CoE (AI), Department of CSE & IT, JIIT** · *May 2025 – Jul 2025*
+- Fine-tuned Transformer-based punctuation restoration models (**BERT, ALBERT, DistilBERT**) — **92% token accuracy**, evaluated via macro F1 across 3 punctuation classes
+- Led dataset collection and preprocessing of **500K+ sentences** — cleaning, tokenizing, and annotating punctuation
+- Reviewed **20+ research papers** on BLSTM, CNN, and Transformer-based punctuation restoration approaches
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <a href="https://github.com/adityakhandelia">
+    <img src="https://github-readme-stats.vercel.app/api?username=adityakhandelia&show_icons=true&theme=tokyonight" height="165" alt="GitHub Stats">
+  </a>
+  <a href="https://github.com/adityakhandelia">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityakhandelia&theme=tokyonight" height="165" alt="GitHub Streak">
+  </a>
+  <br/>
+  <a href="https://github.com/adityakhandelia">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityakhandelia&layout=compact&theme=tokyonight" height="165" alt="Top Languages">
+  </a>
+</div>
+
+---
+
+<div align="center">
+
+![LeetCode](https://img.shields.io/badge/700%2B-Problems%20Solved-FFA116?style=flat-square&logo=leetcode&logoColor=black)
+![Rating](https://img.shields.io/badge/Peak%20Rating-1745-blue?style=flat-square)
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=adityakhandelia&style=flat-square&color=blue" alt="Profile views">
+
+</div>
